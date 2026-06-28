@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-image: url('image/background1.jpg'); /* ← Your background image file */
+            background-size: cover;                  /* Make it fill the whole screen */
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            margin: 0;
+            color: white;
+        }
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.6); /* Dark overlay for readability */
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            color: #fff;
+            font-size: 40px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px #000;
+        }
+        a {
+            display: block;
+            margin: 15px;
+            padding: 12px;
+            width: 220px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #45a049;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <h1>Welcome to the Library Management System</h1>
+        <a href="login.php?type=admin">Admin Login</a>
+        <a href="login.php?type=student">Student Login</a>
+    </div>
+</body>
+</html>
